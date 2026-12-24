@@ -1,8 +1,4 @@
 # Generated from MetaCubeX/meta-rules-dat (GPL-3.0). Do not edit.
-domain_set:
-  - "servd-anthropic-website.b-cdn.net"
-  - "http-intake.logs.us5.datadoghq.com"
-  - "o1158394.ingest.us.sentry.io"
 domain_suffix_set:
   - "ant.dev"
   - "anthropic.com"
@@ -22,3 +18,7 @@ domain_suffix_set:
   - "claudepages.dev"
   - "claudestudio.com"
   - "claudeusercontent.com"
+domain_set:
+  - "http-intake.logs.us5.datadoghq.com"
+  - "o1158394.ingest.us.sentry.io"
+  - "servd-anthropic-website.b-cdn.net"
