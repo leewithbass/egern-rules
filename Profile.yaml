@@ -1,0 +1,109 @@
+# Egern 原生规则订阅配置：不包含代理节点或密码。
+# 导入新配置后添加节点至 🚀 节点选择，然后逐组选择。未配置节点不要连接。
+# 苹果和国内服务优先 DIRECT；私有网络固定 DIRECT。规则集每 24 小时更新。
+ipv6: false
+allow_external_connections: false
+policy_groups:
+- select:
+    name: 🚀 节点选择
+    policies:
+    - REJECT
+    - DIRECT
+- select:
+    name: 🤖 AI 服务
+    policies:
+    - 🚀 节点选择
+    - DIRECT
+    - REJECT
+    flatten: true
+- select:
+    name: 📹 油管视频
+    policies:
+    - 🚀 节点选择
+    - DIRECT
+    - REJECT
+    flatten: true
+- select:
+    name: 🔍 谷歌服务
+    policies:
+    - 🚀 节点选择
+    - DIRECT
+    - REJECT
+    flatten: true
+- select:
+    name: Ⓜ️ 微软服务
+    policies:
+    - 🚀 节点选择
+    - DIRECT
+    - REJECT
+    flatten: true
+- select:
+    name: 🍏 苹果服务
+    policies:
+    - DIRECT
+    - 🚀 节点选择
+    - REJECT
+    flatten: true
+- select:
+    name: 📲 电报消息
+    policies:
+    - 🚀 节点选择
+    - DIRECT
+    - REJECT
+    flatten: true
+- select:
+    name: 🐱 代码托管
+    policies:
+    - 🚀 节点选择
+    - DIRECT
+    - REJECT
+    flatten: true
+- select:
+    name: 🏠 私有网络
+    policies:
+    - DIRECT
+- select:
+    name: 🔒 国内服务
+    policies:
+    - DIRECT
+    - 🚀 节点选择
+    - REJECT
+    flatten: true
+- select:
+    name: 🌍 非中国
+    policies:
+    - 🚀 节点选择
+    - DIRECT
+    - REJECT
+    flatten: true
+- select:
+    name: 🐟 漏网之鱼
+    policies:
+    - 🚀 节点选择
+    - DIRECT
+    - REJECT
+    flatten: true
+default_proxy_group: 🚀 节点选择
+default_subscription_group: 🚀 节点选择
+rules:
+- rule_set: {name: private, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/private.yaml', policy: 🏠 私有网络, update_interval: 86400}
+- rule_set: {name: private-ip, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/private-ip.yaml', policy: 🏠 私有网络, update_interval: 86400}
+- rule_set: {name: category-ai-chat-!cn, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/category-ai-chat-!cn.yaml', policy: 🤖 AI 服务, update_interval: 86400}
+- rule_set: {name: openai, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/openai.yaml', policy: 🤖 AI 服务, update_interval: 86400}
+- rule_set: {name: anthropic, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/anthropic.yaml', policy: 🤖 AI 服务, update_interval: 86400}
+- rule_set: {name: youtube, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/youtube.yaml', policy: 📹 油管视频, update_interval: 86400}
+- rule_set: {name: google, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/google.yaml', policy: 🔍 谷歌服务, update_interval: 86400}
+- rule_set: {name: google-ip, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/google-ip.yaml', policy: 🔍 谷歌服务, update_interval: 86400}
+- rule_set: {name: telegram, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/telegram.yaml', policy: 📲 电报消息, update_interval: 86400}
+- rule_set: {name: telegram-ip, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/telegram-ip.yaml', policy: 📲 电报消息, update_interval: 86400}
+- rule_set: {name: github, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/github.yaml', policy: 🐱 代码托管, update_interval: 86400}
+- rule_set: {name: gitlab, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/gitlab.yaml', policy: 🐱 代码托管, update_interval: 86400}
+- rule_set: {name: atlassian, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/atlassian.yaml', policy: 🐱 代码托管, update_interval: 86400}
+- rule_set: {name: microsoft, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/microsoft.yaml', policy: Ⓜ️ 微软服务, update_interval: 86400}
+- rule_set: {name: onedrive, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/onedrive.yaml', policy: Ⓜ️ 微软服务, update_interval: 86400}
+- rule_set: {name: apple, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/apple.yaml', policy: 🍏 苹果服务, update_interval: 86400}
+- rule_set: {name: icloud, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/icloud.yaml', policy: 🍏 苹果服务, update_interval: 86400}
+- rule_set: {name: geolocation-!cn, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/geolocation-!cn.yaml', policy: 🌍 非中国, update_interval: 86400}
+- rule_set: {name: cn, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/cn.yaml', policy: 🔒 国内服务, update_interval: 86400}
+- rule_set: {name: cn-ip, match: 'https://raw.githubusercontent.com/leewithbass/egern-rules/main/rules/cn-ip.yaml', policy: 🔒 国内服务, update_interval: 86400}
+- default: {policy: 🐟 漏网之鱼}
