@@ -1,0 +1,106 @@
+{
+  "upstream": "https://github.com/MetaCubeX/meta-rules-dat",
+  "revision": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
+  "sets": {
+    "private": {
+      "count": 132,
+      "sha256": "678009cd05b59d9339c3c11287b1330550d85fcf0f140d9853892f44011cfc95",
+      "source_sha256": "db9b2da8d7e90f09e183dcde096f72adaacd8de21e0f09d364b413085ecb7b57"
+    },
+    "private-ip": {
+      "count": 28,
+      "sha256": "ba94415e80a01390e39d9ae0ed40349f6801eac7536375208d1ccf097890f320",
+      "source_sha256": "3105f74241f0c3fc4e0d3a67ffc33a018a3eb7913725a7219576603b79935c3c"
+    },
+    "category-ai-chat-!cn": {
+      "count": 250,
+      "sha256": "3cfc65119c17ae3a3fb4c1ee7008382e4706818713de850c22ade7fa13ffae70",
+      "source_sha256": "ec9bd031426ba7a1f8b3261d18bf1d79de5ce6bb4516bb9300683b65d7f08d8b"
+    },
+    "openai": {
+      "count": 29,
+      "sha256": "c7fefa239b9e76f62d616347ad89a5cb64e41f896fdb441dab5527632edb3c34",
+      "source_sha256": "7fe182c9abc1bdc1e6214ae92a2c333aedf8053ef73c2962504a2e4b36404066"
+    },
+    "anthropic": {
+      "count": 21,
+      "sha256": "c55424f4e2613069464828756167d370974793a7502edeef0415085c87fabbfc",
+      "source_sha256": "31ef22b857da25cdfb4080bde74a485fed52eccc6fc14311193f811945938d78"
+    },
+    "youtube": {
+      "count": 179,
+      "sha256": "be1b47028200a02cf5554f3eebe0f01b3d07cbcbe8376d7f4db908dfec494fba",
+      "source_sha256": "d84abbe27a7acddbe1b01138845f73dea54e97203caff143fa92ea99e5e788fa"
+    },
+    "google": {
+      "count": 1088,
+      "sha256": "e8ebe53b662e2a6d287b2cea38d3a8a92e398dfab97dcb9820d664e5d2a37f01",
+      "source_sha256": "602790bf2c21ba9cbe305d35915ff71177e6d24941db63fed639505a1df9922e"
+    },
+    "google-ip": {
+      "count": 6663,
+      "sha256": "e90c9f34668b5515e75f7a3d98b79ddeacb8da71af9a7fdabdf364cb7c39ba51",
+      "source_sha256": "68b5d981e6235f75fabd84d165dadc290b815323bfba2763a31977cf0fea87b5"
+    },
+    "telegram": {
+      "count": 21,
+      "sha256": "dd3936bced4c1436f5722d4136815ddf36179ea1526f3682a4d235b4b10a2855",
+      "source_sha256": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329"
+    },
+    "telegram-ip": {
+      "count": 12,
+      "sha256": "04b61457e77204618290da25545bfd9f1eb84a87ed705547254bc0c365fae7e4",
+      "source_sha256": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181"
+    },
+    "github": {
+      "count": 66,
+      "sha256": "f7ee010bdcbfe42a817c698b2cf840cb1eec9013e6b486fd9af872e4633be376",
+      "source_sha256": "df4830f1c82e3e5bfef499d48a9540e948bdb83235f1c3fd311780691bfd7fc0"
+    },
+    "gitlab": {
+      "count": 5,
+      "sha256": "0e41371c7c8c6e495889b71677d8cb42dd73e2079cde99a864ff11b14dc55a78",
+      "source_sha256": "1b6c88c147c03925bc73878e30985985d58b39be22338e8688aaca8079ba4f69"
+    },
+    "atlassian": {
+      "count": 11,
+      "sha256": "6da6e3cb38d6d4c7af8f8bfeb4c623e4ac6ef7753a07bf203c3acf761cbd4007",
+      "source_sha256": "d4315d45c2a15bc0358c1b9b6390675e2539b14f8c42b74a054c457fe3e94282"
+    },
+    "microsoft": {
+      "count": 758,
+      "sha256": "d504109b79c89a01546f3efc66a2da5765720ac3b6c29ec84132deb8ee40c4ef",
+      "source_sha256": "ab7e6207953a179375d4df98c37cd50b59765ee2ff7a8a1796cd9456275c388e"
+    },
+    "onedrive": {
+      "count": 16,
+      "sha256": "70a8031e003aa3fa0cb9fa7a3b50caefd0f6a1e0da39d0d8dd1ac7916d095c5d",
+      "source_sha256": "9c11417141d57b2f1f8d4474602858c65f28185304103afedea6eb5a1182b72a"
+    },
+    "apple": {
+      "count": 1673,
+      "sha256": "d46401af9bbe49921c239894a2f9c6714f169871dbe46bcf6aa47dc97867749e",
+      "source_sha256": "7e7470e6a0ce22cefd93d867feb4b329e82e28981c75dccce07bff8edbd3f4ca"
+    },
+    "icloud": {
+      "count": 53,
+      "sha256": "b13640dad32a18dd2cf383f452794980ffd34aa6e7ebbcfdba9815da50362746",
+      "source_sha256": "c7ad31208abbb74cb84f446b41e4f37a1086401e374f7825d73e79be1eea6e88"
+    },
+    "geolocation-!cn": {
+      "count": 26855,
+      "sha256": "3cafe7ad7e36333fa707d1969ca31ebb3fb1fa0076306d42ff3db9a3551b4ee8",
+      "source_sha256": "04d87eee5349d0a5e9340e639b1c85f53735313e2af06cd3600d9e040230f852"
+    },
+    "cn": {
+      "count": 110177,
+      "sha256": "19026e7e84435252126ba044e0a67a21a38ed8548deee0168d408fb137bd529b",
+      "source_sha256": "703c706f925afa756a404136ce2cbea856763969d241280ce55345519dc9332f"
+    },
+    "cn-ip": {
+      "count": 5427,
+      "sha256": "eda61e64f4f15641fed5b2d159e850be5118552b657c0437bdf0168b52711c74",
+      "source_sha256": "a7cb40d7e3082bef6d33f8c3bb2039e3b210c119b456e3ab0bb18879c5d5af52"
+    }
+  }
+}

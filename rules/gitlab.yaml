@@ -1,0 +1,8 @@
+# Generated from MetaCubeX/meta-rules-dat (GPL-3.0). Do not edit.
+domain_set:
+  - "gitlab-assets.oss-cn-hongkong.aliyuncs.com"
+domain_suffix_set:
+  - "gitlab.com"
+  - "gitlab.io"
+  - "gitlab.net"
+  - "gitlab-static.net"
