@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/MetaCubeX/meta-rules-dat",
-  "revision": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+  "revision": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
   "sets": {
     "private": {
       "count": 132,
@@ -13,9 +13,9 @@
       "source_sha256": "3105f74241f0c3fc4e0d3a67ffc33a018a3eb7913725a7219576603b79935c3c"
     },
     "category-ai-chat-!cn": {
-      "count": 250,
-      "sha256": "cce92b53745e2eaae5242c0688e877f5a7b50171d2fa5fe7aeb2a3a8bda3813e",
-      "source_sha256": "73a8ffebde93660a0f39623ccb7226001ea90637c7e20899a811126c7ee0534a"
+      "count": 253,
+      "sha256": "c33910116587a1990b32a5ed0fb82c5384c3be63fbccfcc3a32cafbcc2c0d0b1",
+      "source_sha256": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253"
     },
     "openai": {
       "count": 29,
@@ -33,9 +33,9 @@
       "source_sha256": "f49ac374f30def59e3265156447309953b8bae7a25ae9694eafeec434f85b9b1"
     },
     "google": {
-      "count": 968,
-      "sha256": "22244e3ca8bad668be2c9f854764186ccede3a072708601c2ce924030abeda71",
-      "source_sha256": "7f3fd141568cb1e84844a7bfd2b449aa8751ad090f600be9457da54758038368"
+      "count": 969,
+      "sha256": "75e7d10230bcf3f74ef4fb5ac891fce879f0f968df01b9c4f395033491286292",
+      "source_sha256": "c3c577777aedf0948e0d3b737f771e4c34df8c242f66f75f819b718858ab5f8e"
     },
     "google-ip": {
       "count": 6698,
@@ -88,14 +88,14 @@
       "source_sha256": "9647ff5135eae6dfe09f9b9a8cf6295515121a2f3d77555cbc21616f96b5bce9"
     },
     "geolocation-!cn": {
-      "count": 26928,
-      "sha256": "d78eb7f81b08c832b5ae72458dd09aec6ba6bb47b9e18ebded15ef3c11baae87",
-      "source_sha256": "072d82ccbd540d4243e183d10083d27d112a419ec1728b8e8846ef507e6af7a1"
+      "count": 26933,
+      "sha256": "98f88ebb92a253c95db45cf57fcfa3e80c286474245a463e75a76e2394dab64e",
+      "source_sha256": "46e8b98fd670cf907619f584331c1c16fd6ae0166aded3b15514c2af3f988d9c"
     },
     "cn": {
-      "count": 108681,
-      "sha256": "1e1bf816ad265451c9c01d6402042d4f71a7afc3bf73e455546fa61d22206086",
-      "source_sha256": "5437e219fef030a5a7693c7d5d68be1af7d0f700a8853588a48714d3c1058843"
+      "count": 108629,
+      "sha256": "d72490ac5d7a94b5144efea0287137634ec3d61fab8ab566b8c201a884d97978",
+      "source_sha256": "66eee01db8fc6e745be0ae2a68baaf0fdea6f6b5163e9d8992aae48be105a7d2"
     },
     "cn-ip": {
       "count": 5404,
