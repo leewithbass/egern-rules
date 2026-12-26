@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/MetaCubeX/meta-rules-dat",
-  "revision": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+  "revision": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
   "sets": {
     "private": {
       "count": 132,
@@ -88,9 +88,9 @@
       "source_sha256": "9647ff5135eae6dfe09f9b9a8cf6295515121a2f3d77555cbc21616f96b5bce9"
     },
     "geolocation-!cn": {
-      "count": 26933,
-      "sha256": "98f88ebb92a253c95db45cf57fcfa3e80c286474245a463e75a76e2394dab64e",
-      "source_sha256": "46e8b98fd670cf907619f584331c1c16fd6ae0166aded3b15514c2af3f988d9c"
+      "count": 26934,
+      "sha256": "2e0568488cefbcc414bfa2404539d62972fd729cbe8e4dda0ef94d3572a3320f",
+      "source_sha256": "bfd32bc9627112a8c6baed82980172cd56ffed2f80699bd321d156461b68bdd8"
     },
     "cn": {
       "count": 108629,
