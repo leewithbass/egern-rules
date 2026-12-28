@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/MetaCubeX/meta-rules-dat",
-  "revision": "a8dc064e04882da27e3fd19c22c4f9498b235c66",
+  "revision": "339cbd70d827d5461fa04a83a11319a637cb5a87",
   "sets": {
     "private": {
       "count": 132,
