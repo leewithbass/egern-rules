@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/MetaCubeX/meta-rules-dat",
-  "revision": "339cbd70d827d5461fa04a83a11319a637cb5a87",
+  "revision": "c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4",
   "sets": {
     "private": {
       "count": 132,
@@ -13,9 +13,9 @@
       "source_sha256": "3105f74241f0c3fc4e0d3a67ffc33a018a3eb7913725a7219576603b79935c3c"
     },
     "category-ai-chat-!cn": {
-      "count": 253,
-      "sha256": "c33910116587a1990b32a5ed0fb82c5384c3be63fbccfcc3a32cafbcc2c0d0b1",
-      "source_sha256": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253"
+      "count": 255,
+      "sha256": "4ff24452f55841da42a4369593e31d529e086940badeac466c80ec43a11f86d9",
+      "source_sha256": "69eca5fac6f8c92fe1e5479b5ca717e4b20862ff7193ec8e2442360473c6ada4"
     },
     "openai": {
       "count": 29,
@@ -28,14 +28,14 @@
       "source_sha256": "30b6815eb5dfd7e6af11933a8612537a110a72cf5e0b281864ef73b88d93ee9d"
     },
     "youtube": {
-      "count": 179,
-      "sha256": "3abae97183fc19181bb9bff1b24350fbf7ef8e39d9aad0a1dfd4b0a2abb7944a",
-      "source_sha256": "f49ac374f30def59e3265156447309953b8bae7a25ae9694eafeec434f85b9b1"
+      "count": 194,
+      "sha256": "9f61435fec43867281beddb449bc5efcbe5ceaf567ee8be5040428131da246c8",
+      "source_sha256": "e3769fa6de58b061f60aa28ee3d216ef3d5e4ec8b1e9732338e934bf352cb3ec"
     },
     "google": {
-      "count": 969,
-      "sha256": "75e7d10230bcf3f74ef4fb5ac891fce879f0f968df01b9c4f395033491286292",
-      "source_sha256": "c3c577777aedf0948e0d3b737f771e4c34df8c242f66f75f819b718858ab5f8e"
+      "count": 983,
+      "sha256": "e727cb426b001dc7167e633163671cf0a135e243dbf02f4694b3236881b510f6",
+      "source_sha256": "021147bf42111edd2b2b6b8c8b501475dde58de8c419dcf19874176b44ffa6f0"
     },
     "google-ip": {
       "count": 6698,
@@ -43,9 +43,9 @@
       "source_sha256": "997bcd93ac87dc99770063470db265b4315020f72d2cf4993497e656409c4839"
     },
     "telegram": {
-      "count": 21,
-      "sha256": "dd3936bced4c1436f5722d4136815ddf36179ea1526f3682a4d235b4b10a2855",
-      "source_sha256": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329"
+      "count": 22,
+      "sha256": "0a180317e62c96aba98268d046940f8f64d6ed08498423cfed12b0a18cca3616",
+      "source_sha256": "88a543b8d6a68db65f5afb0f6f792eaf4f8441486c17cdf2ef284f3231d09343"
     },
     "telegram-ip": {
       "count": 12,
@@ -53,9 +53,9 @@
       "source_sha256": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181"
     },
     "github": {
-      "count": 64,
-      "sha256": "48e98e13bf99ec45bd9933ccba1b1125dc0bcabb545c1055de1614d025114724",
-      "source_sha256": "c054d358e0ae0d07f18a48e6da19c6ac1d5d193a20e7520d54226509ab662c9a"
+      "count": 44,
+      "sha256": "ece9578a88985be50ce32ea583920bf3ba289be64ae4fd75d86210c6d1da6a84",
+      "source_sha256": "d7a8168c3a3bf500247bacb7870119610368fea7d0b23533a188852edd30ee62"
     },
     "gitlab": {
       "count": 5,
@@ -78,9 +78,9 @@
       "source_sha256": "d0f783b6bfe8cba974cf091125441421293f8942a5fccc9f5d951d3079694dd0"
     },
     "apple": {
-      "count": 1668,
-      "sha256": "f2cdc86175749e7d763379f83894b5c7044f63df9b103d508c5c519672898401",
-      "source_sha256": "00129455f5fd9055fea7e7f2d6b6fa2b851a00640b560b44e95400dec2c2219b"
+      "count": 1669,
+      "sha256": "30f8cb10b432de9eefb6ffa58570ca11e74277a5362546097e02baf38df16681",
+      "source_sha256": "286d00f68035354a76da493fd72ab2c4ac7470cb98fc27684657224036306a8a"
     },
     "icloud": {
       "count": 53,
@@ -88,9 +88,9 @@
       "source_sha256": "9647ff5135eae6dfe09f9b9a8cf6295515121a2f3d77555cbc21616f96b5bce9"
     },
     "geolocation-!cn": {
-      "count": 26970,
-      "sha256": "591101910a32071501cb657daf7dac6193b5ecb88bbcb4b3b8d5ec29267f488d",
-      "source_sha256": "28948fee7e203b607dab0a1660ee1e6f9743b5e0b18b65d33b23c46c8f88f2f9"
+      "count": 26988,
+      "sha256": "db559931fb350cf1bc5185da6669bbecbf165cae94328264fd818cc4696ef7f6",
+      "source_sha256": "0b593ed051b2805ab519478046e4c486550a8e77d71cc95b150dfe63870c3de0"
     },
     "cn": {
       "count": 108629,
