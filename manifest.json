@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/MetaCubeX/meta-rules-dat",
-  "revision": "27b4681be210b4c2fcda963c48c5e8e1dfdead32",
+  "revision": "59a27ca9d64050847ac56c25456c8594c549e882",
   "sets": {
     "private": {
       "count": 132,
@@ -13,9 +13,9 @@
       "source_sha256": "3105f74241f0c3fc4e0d3a67ffc33a018a3eb7913725a7219576603b79935c3c"
     },
     "category-ai-chat-!cn": {
-      "count": 256,
-      "sha256": "3b16d9ad5ee1878fff341ebe3191eeaf1d764f1f76bd0cf8235f1adb4643155f",
-      "source_sha256": "558b9c56b1099edf8734346dbae2ee9ec83902124d0cd51c29108687be1de27d"
+      "count": 257,
+      "sha256": "7fb7c469b9209417afd7199b1729e1e62bb7ceafdc5487b1510cf8ea56ac33c4",
+      "source_sha256": "be66b270dec601e9bd2c2a9340156de071f3318e4e5e0d9a012e334a894107dc"
     },
     "openai": {
       "count": 29,
@@ -33,14 +33,14 @@
       "source_sha256": "e3769fa6de58b061f60aa28ee3d216ef3d5e4ec8b1e9732338e934bf352cb3ec"
     },
     "google": {
-      "count": 984,
-      "sha256": "a8f24b7a70076ee54e70f0f0febfef7abfefefc4344eafa0fe2dfb1bff181fa4",
-      "source_sha256": "fef44649a288122eb465133719baaba3d2c0c03b83b79e3a046f026c69d85bf2"
+      "count": 986,
+      "sha256": "9c6ab6b2cd6c71435a479a545ae457e0e7803c9be4a4863c7973753c7ea95868",
+      "source_sha256": "de20fff385c0abd6976f2fbb1732b720ab7c7c75e78a497768e66cc36ba9bab7"
     },
     "google-ip": {
-      "count": 6698,
-      "sha256": "a91e4f494db293b17aade250b187edcc794b20beb81ab42af8680f865c7703df",
-      "source_sha256": "997bcd93ac87dc99770063470db265b4315020f72d2cf4993497e656409c4839"
+      "count": 6733,
+      "sha256": "ebf41b8a1232ebcb04dc6b014a7e6a992c1126e7c22ce03f8bc244101c9e3cc2",
+      "source_sha256": "6aa276127f8a054534e78af923e0b7b2995d1cb9a1d777112e2f724f2597320e"
     },
     "telegram": {
       "count": 22,
@@ -88,9 +88,9 @@
       "source_sha256": "9647ff5135eae6dfe09f9b9a8cf6295515121a2f3d77555cbc21616f96b5bce9"
     },
     "geolocation-!cn": {
-      "count": 26999,
-      "sha256": "8759701cdb01c866623aee9f4a8f9c263f503066f6fa1d3aeb57b735750ca60e",
-      "source_sha256": "ee6790aa86594f6e1fb7bdb4f539ffaee1b3a25bc2d56a950de09f9ad58fa535"
+      "count": 27006,
+      "sha256": "3bf022a08a6c7541e64e80d39e17e0f89dd36e140201ac69602e72cc848ccd26",
+      "source_sha256": "1582247adb010853ce266bb597fba85a751c2f7bbba0e163805509defc1d47cc"
     },
     "cn": {
       "count": 108644,
@@ -98,9 +98,9 @@
       "source_sha256": "5a2c20a89f707801122e17b77ac23136d2437d88914f6dd5f669b6a7009703a8"
     },
     "cn-ip": {
-      "count": 5404,
-      "sha256": "5c7052957a49a3ffc7cb9986d524cb3fe09bd8bc88b1011381d04fb03c0c087b",
-      "source_sha256": "0030f507355b702d4cde8e8cee42462630957e25a10c30ec6cafff6c76eaf754"
+      "count": 5407,
+      "sha256": "82182e15858a9e67e0fe532e91fd92777d3d580f2d9e72bdb92c8210c4ad3803",
+      "source_sha256": "0da4645646afd7b115cf295eda5314290fa586ea27e970fe49531a0273885d96"
     }
   }
 }
